@@ -1,132 +1,268 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — My Secretary</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - My Secretary</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
-    h1 { color: #1a1a1a; }
-    h2 { color: #2c2c2c; margin-top: 2em; border-bottom: 1px solid #eee; padding-bottom: 6px; }
-    table { border-collapse: collapse; width: 100%; margin: 1em 0; }
-    th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
-    th { background: #f5f5f5; }
-    a { color: #0066cc; }
-    em { color: #666; }
-    code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; font-size: 0.9em; }
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f4;
+      --surface: #ffffff;
+      --text: #182022;
+      --muted: #5e6a6f;
+      --accent: #1565c0;
+      --border: #d9e0e3;
+      --table: #eef4fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(180deg, #eef3f7 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 18px 64px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 22px;
+      box-shadow: 0 18px 40px rgba(21, 35, 45, 0.08);
+    }
+
+    h1, h2 {
+      line-height: 1.2;
+      margin-top: 0;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: clamp(1.25rem, 2vw, 1.55rem);
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    p, li {
+      font-size: 1.02rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+
+    .lead {
+      font-size: 1.08rem;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0 10px;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--table);
+    }
+
+    blockquote {
+      margin: 20px 0;
+      padding: 14px 16px;
+      border-left: 4px solid var(--accent);
+      background: #f4f8fc;
+      color: #223036;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
   </style>
 </head>
 <body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy - My Secretary</h1>
+      <p class="meta">Last updated: March 2026 (updated for AdMob advertising disclosure)</p>
 
-<h1>Privacy Policy — My Secretary</h1>
-<p><em>Last updated: March 2026 (updated for AdMob advertising disclosure)</em></p>
+      <h2>Overview</h2>
+      <p class="lead">My Secretary is a local-first, offline-first personal organiser. Your privacy is the foundation of how it is built.</p>
+      <ul>
+        <li><strong>No account required.</strong> You never need to sign up or log in.</li>
+        <li><strong>Your notes stay on your device.</strong> All notes, tasks, and settings are stored in a local SQLite database on your phone and are never transmitted to our servers.</li>
+        <li><strong>Advertising.</strong> The app displays interstitial ads served by Google AdMob. AdMob may collect a device advertising identifier for ad delivery. See Section 4 for details.</li>
+        <li><strong>No analytics.</strong> We do not use analytics or crash-reporting services.</li>
+        <li><strong>No personal data collected by us.</strong> We do not collect, process, or store any personal information on external servers.</li>
+      </ul>
 
-<h2>Overview</h2>
-<p>My Secretary is a <strong>local-first, offline-first</strong> personal organiser. Your privacy is the foundation of how it is built:</p>
-<ul>
-  <li><strong>No account required.</strong> You never need to sign up or log in.</li>
-  <li><strong>Your notes stay on your device.</strong> All notes, tasks, and settings are stored in a local SQLite database on your phone and are never transmitted to our servers.</li>
-  <li><strong>Advertising.</strong> The App displays interstitial ads served by Google AdMob. AdMob may collect a device advertising identifier for ad delivery. See Section 4 for full details.</li>
-  <li><strong>No analytics.</strong> We do not use any analytics or crash-reporting services.</li>
-  <li><strong>No personal data collected by us.</strong> We do not collect, process, or store any personal information on external servers.</li>
-</ul>
+      <h2>1. What Data the App Stores</h2>
+      <p>All data is stored exclusively on your device in a local SQLite database. This includes:</p>
+      <ul>
+        <li>Note text, tags, due dates, and priority settings</li>
+        <li>App settings and preferences stored via Android SharedPreferences</li>
+        <li>Recurring event schedules such as birthdays and monthly bills</li>
+      </ul>
+      <p>This data is accessible only to you and to the app itself. It is not transmitted to the developer or any third party under normal operation.</p>
 
-<h2>1. What Data the App Stores</h2>
-<p>All data is stored <strong>exclusively on your device</strong> in a local SQLite database. This includes:</p>
-<ul>
-  <li>Note text, tags, due dates, and priority settings</li>
-  <li>Image attachments (stored in the app's private storage folder)</li>
-  <li>App settings and preferences (stored via Android SharedPreferences)</li>
-  <li>Recurring event schedules (birthdays, monthly bills, etc.)</li>
-</ul>
-<p>This data is accessible only to you and to the App itself. It is not transmitted to the developer or any third party under normal operation.</p>
+      <h2>2. Device Permissions Requested and Why</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why It Is Needed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>RECORD_AUDIO</code></td>
+            <td>Voice dictation lets you speak notes instead of typing. Audio is processed by your device's speech engine and is never sent to our servers.</td>
+          </tr>
+          <tr>
+            <td><code>POST_NOTIFICATIONS</code></td>
+            <td>Shows reminders and due-date alerts.</td>
+          </tr>
+          <tr>
+            <td><code>SCHEDULE_EXACT_ALARM</code></td>
+            <td>Schedules notifications at the precise time you set.</td>
+          </tr>
+          <tr>
+            <td><code>WAKE_LOCK</code> / <code>VIBRATE</code></td>
+            <td>Allows notifications to wake the screen and vibrate when delivered.</td>
+          </tr>
+          <tr>
+            <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>Reschedules alarms automatically after a device restart.</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code></td>
+            <td>Required for Google AdMob to fetch and display interstitial ads.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Permissions that require user consent are requested at runtime. If you deny a permission, the corresponding feature will be unavailable, but the rest of the app will continue to function.</p>
 
-<h2>2. Device Permissions Requested and Why</h2>
-<table>
-  <tr><th>Permission</th><th>Why It Is Needed</th></tr>
-  <tr><td><code>RECORD_AUDIO</code></td><td>Voice dictation — lets you speak notes instead of typing. Audio is processed by your device's on-device speech engine and is <strong>never sent to our servers</strong>.</td></tr>
-  <tr><td><code>CAMERA</code></td><td>Attach a photo to a note directly from your camera. Images are stored locally.</td></tr>
-  <tr><td><code>READ_EXTERNAL_STORAGE</code></td><td>Attach an image from your gallery (Android 12 and below).</td></tr>
-  <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show reminders and due-date alerts.</td></tr>
-  <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Schedule notifications at the precise time you set.</td></tr>
-  <tr><td><code>WAKE_LOCK</code> / <code>VIBRATE</code></td><td>Allow notifications to wake the screen and vibrate when delivered.</td></tr>
-  <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Reschedule your alarms automatically after a device restart.</td></tr>
-  <tr><td><code>INTERNET</code></td><td>Required for Google AdMob to fetch and display interstitial ads (see Section 4).</td></tr>
-</table>
-<p>All permissions are requested at runtime. You may deny any permission; the corresponding feature will be unavailable, but the rest of the App will continue to function.</p>
+      <h2>3. Voice Input and Speech Recognition</h2>
+      <p>When you use the voice dictation feature:</p>
+      <ul>
+        <li>Audio is captured by your device's microphone and processed by the Android speech recognition service provided by Google or your device manufacturer.</li>
+        <li>Audio may be sent to the speech provider's servers depending on your device configuration. That processing is governed by the provider's privacy policy, not ours.</li>
+        <li>My Secretary receives only the resulting text transcript. No audio is stored by the app.</li>
+      </ul>
+      <p>You can disable voice input at any time by revoking the <code>RECORD_AUDIO</code> permission in Android Settings.</p>
 
-<h2>3. Voice Input and Speech Recognition</h2>
-<p>When you use the voice dictation feature:</p>
-<ul>
-  <li>Audio is captured by your device's microphone and processed by the <strong>Android Speech Recognition service</strong> provided by Google or your device manufacturer.</li>
-  <li>Audio is handled by the operating system's speech engine — this may involve sending audio to Google's servers if your device is configured to use Google's speech recognition. This is governed by <strong>Google's Privacy Policy</strong>, not ours.</li>
-  <li>My Secretary receives only the resulting text transcript. No audio is stored by the App.</li>
-</ul>
-<p>You can disable voice input at any time by revoking the <code>RECORD_AUDIO</code> permission in your Android Settings.</p>
+      <h2>4. Advertising - Google AdMob</h2>
+      <p>My Secretary displays interstitial full-screen ads served by Google AdMob, a service provided by Google LLC.</p>
+      <p><strong>What AdMob may collect:</strong></p>
+      <ul>
+        <li>Android Advertising ID</li>
+        <li>Approximate location derived from IP address</li>
+        <li>Interaction events with the ad</li>
+      </ul>
+      <p><strong>How it works:</strong></p>
+      <ul>
+        <li>Ads are fetched over an internet connection when the app decides to show one.</li>
+        <li>My Secretary does not share your note content, voice recordings, or personal data with AdMob.</li>
+        <li>Ad frequency is capped at at most one interstitial per 24 hours.</li>
+        <li>AdMob's data use is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+      </ul>
+      <p><strong>Your choices:</strong></p>
+      <ul>
+        <li>You can reset or opt out of ad personalisation via Android Settings - Privacy - Ads.</li>
+        <li>The <code>INTERNET</code> permission is required for ads to load. Revoking it prevents ads from appearing, but the rest of the app continues to work.</li>
+      </ul>
 
-<h2>4. Advertising — Google AdMob</h2>
-<p>My Secretary displays <strong>interstitial (full-screen) ads</strong> served by Google AdMob, a service provided by Google LLC.</p>
-<p><strong>What AdMob may collect:</strong></p>
-<ul>
-  <li>Android Advertising ID (a resettable device identifier used to serve relevant ads)</li>
-  <li>Approximate location (country/region, derived from IP address)</li>
-  <li>Interaction events with the ad (e.g. whether the ad was tapped or dismissed)</li>
-</ul>
-<p><strong>How it works:</strong></p>
-<ul>
-  <li>Ads are fetched over an internet connection when the App decides to show one.</li>
-  <li>My Secretary does <strong>not</strong> share your note content, voice recordings, or personal data with AdMob.</li>
-  <li>Ad frequency is capped — at most one interstitial per 24 hours.</li>
-  <li>AdMob's data use is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
-</ul>
-<p><strong>Your choices:</strong></p>
-<ul>
-  <li>You can reset or opt out of ad personalisation via <strong>Android Settings → Privacy → Ads</strong>.</li>
-  <li>The <code>INTERNET</code> permission is required for ads to load; revoking it will prevent ads from appearing but the rest of the App will continue to work.</li>
-</ul>
+      <h2>5. Export, Backup, and Sharing</h2>
+      <p>The app includes a backup/export feature and a share feature.</p>
+      <ul>
+        <li><strong>Backup to Phone:</strong> creates an AES-256-GCM encrypted JSON file in your device's Downloads folder. The file is protected by a password you choose, with the key derived using PBKDF2-HMAC-SHA256 with 100,000 iterations.</li>
+        <li><strong>Export Backup:</strong> shares the most recently created backup file via Android's share sheet so you can send it to Google Drive, email, or another app for safekeeping.</li>
+        <li><strong>Restore from Backup:</strong> imports and decrypts a previously created backup file, replacing all current notes. Your backup password is required to restore.</li>
+        <li><strong>Sharing individual notes:</strong> uses Android's standard share sheet. What happens to shared content is governed by the receiving app's own privacy policy.</li>
+      </ul>
+      <p>We do not receive copies of exported, backed-up, or shared data. The backup file is entirely under your control. <strong>If you lose or forget your backup password, the data in that backup cannot be recovered.</strong></p>
+      <blockquote>
+        <strong>Important:</strong> All your notes exist only on your device. Always create and store an encrypted backup before switching phones, performing a factory reset, or uninstalling the app.
+      </blockquote>
 
-<h2>5. Export and Sharing</h2>
-<p>The App includes an export feature that allows you to save your notes to a JSON file on your device, and a share feature that lets you share individual notes via other apps installed on your phone.</p>
-<ul>
-  <li><strong>Export:</strong> creates a file in your device's Downloads folder or a location you choose. This file contains your note data and is under your control.</li>
-  <li><strong>Share:</strong> uses Android's standard share sheet. What happens to shared content is governed by the receiving app's own privacy policy.</li>
-</ul>
-<p>We do not receive copies of exported or shared data.</p>
+      <h2>6. On-Device Auto-Classification</h2>
+      <p>My Secretary uses a rule-based on-device system to automatically classify your notes by type and life area.</p>
+      <ul>
+        <li>It runs entirely on your device.</li>
+        <li>It does not send note content to any external server.</li>
+        <li>It does not require internet access.</li>
+      </ul>
+      <p>No cloud AI or external language model is currently used. Any AI features added in future will be clearly disclosed in an updated privacy policy.</p>
 
-<h2>6. On-Device Classification Model (ONNX)</h2>
-<p>My Secretary includes an on-device semantic model (Snowflake Arctic XS) for optional feature use. This model:</p>
-<ul>
-  <li>Runs <strong>entirely on your device</strong> using ONNX Runtime.</li>
-  <li>Does <strong>not</strong> send data to any external server.</li>
-  <li>Does <strong>not</strong> require internet access.</li>
-</ul>
+      <h2>7. Children's Privacy</h2>
+      <p>My Secretary is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal data, please contact us so we can address the situation.</p>
 
-<h2>7. Children's Privacy</h2>
-<p>My Secretary is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal data, please contact us so we can address the situation.</p>
+      <h2>8. Data Retention and Deletion</h2>
+      <p>We do not hold your data. All data is stored on your device and you are in full control.</p>
+      <ul>
+        <li>Delete individual notes from within the app at any time.</li>
+        <li>Clear all data by uninstalling the app. Android removes associated files and databases.</li>
+        <li>Export before uninstall if you wish to keep a copy.</li>
+      </ul>
 
-<h2>8. Data Retention and Deletion</h2>
-<p>We do not hold your data. All data is stored on your device and you are in full control:</p>
-<ul>
-  <li><strong>Delete individual notes</strong> from within the App at any time.</li>
-  <li><strong>Clear all data</strong> by uninstalling the App. Android will remove all associated files and databases.</li>
-  <li><strong>Export before uninstall</strong> if you wish to keep a copy.</li>
-</ul>
+      <h2>9. Security</h2>
+      <p><strong>Database encryption:</strong> Your notes are stored in a SQLite database encrypted end-to-end using AES-256 via SQLCipher. The encryption key is generated per device and stored in the Android Keystore. Your note content is never stored in plaintext on disk.</p>
+      <p><strong>Backup encryption:</strong> Exported backup files are protected by AES-256-GCM encryption using a password you choose, with the key derived via PBKDF2-HMAC-SHA256 with 100,000 iterations.</p>
+      <p><strong>Passwords and credentials stored in the app:</strong> My Secretary includes a dedicated Passwords section in the Reference shelf. Any credentials stored there benefit from the same database encryption described above. However:</p>
+      <ul>
+        <li>Encryption protects data at rest on your device. Once your device is unlocked, a rooted device with sufficient access could still expose app storage.</li>
+        <li>You remain responsible for your device lock screen security and for keeping your backup password safe and separate from the app.</li>
+        <li>My Secretary is a personal organiser, not a dedicated password manager. If you need advanced password management features, consider a dedicated password manager alongside this app.</li>
+      </ul>
+      <p><strong>Key principle:</strong> We cannot access your data. No note content, backup file, or encryption key is ever transmitted to the developer or any third party.</p>
 
-<h2>9. Security</h2>
-<p>Your notes are stored in a standard SQLite database in the App's private Android storage. This storage is not accessible to other apps on a non-rooted device. We do not implement additional encryption at rest, so we advise against storing highly sensitive secrets (e.g. banking passwords) without additional security measures.</p>
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time. The updated version will be published on the app's Google Play Store listing. Continued use of the app after the update constitutes acceptance of the revised policy.</p>
 
-<h2>10. Changes to This Privacy Policy</h2>
-<p>We may update this Privacy Policy from time to time. The updated version will be published on the App's Google Play Store listing. Continued use of the App after the update constitutes acceptance of the revised policy.</p>
+      <h2>11. Your Rights</h2>
+      <p>Depending on your country of residence, you may have rights regarding your personal data under applicable privacy law such as GDPR, UK GDPR, or CCPA. Since My Secretary does not collect or process your personal data on our servers, most of these rights are exercised directly on your device by you.</p>
+      <p>If you have questions or concerns, please contact us via the support email on the Google Play Store listing.</p>
 
-<h2>11. Your Rights</h2>
-<p>Depending on your country of residence, you may have rights regarding your personal data under applicable privacy law (e.g. GDPR, UK GDPR, CCPA). Since My Secretary does not collect or process your personal data on our servers, most of these rights are exercised directly on your device by you.</p>
-<p>If you have questions or concerns, please contact us via the support email on the Google Play Store listing.</p>
+      <h2>12. Contact</h2>
+      <p>For privacy-related enquiries, please contact the developer via the support email address listed on the Google Play Store page for My Secretary.</p>
 
-<h2>12. Contact</h2>
-<p>For privacy-related enquiries, please contact the developer via the support email address listed on the Google Play Store page for My Secretary.</p>
-
-<hr>
-<p><em>This privacy policy applies to the My Secretary Android application published on the Google Play Store.</em></p>
-
+      <p class="footer">This privacy policy applies to the My Secretary Android application published on the Google Play Store.</p>
+    </div>
+  </div>
 </body>
 </html>
